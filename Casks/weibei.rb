@@ -1,7 +1,7 @@
 cask "weibei" do
-  version "0.0.6"
+  version "0.0.7"
   arch arm: "arm64", intel: "x86_64"
-  sha256 arm: "ebf57236de31bb1f5596367c2af77f4864cd0335532d61b1dac80d1670b18138", intel: "5e0e162087ed0285f552ce2418dbd0a8853663b4fc95c5025bc20856a88abb17"
+  sha256 arm: "9e8c2120acf845e64ad5a5cfefa325abded02cf823120d9d578a8015153724d6", intel: "89f3c9e4f0fbc38bd2413b7cbabda9601563af5e32f4c3e48ae81eaaf322f599"
 
   url "https://github.com/WroughtMind/weibei/releases/download/v#{version}/WeiBei-#{version}-macOS-#{arch}.dmg"
   name "魏碑"
@@ -13,7 +13,7 @@ cask "weibei" do
   app "魏碑.app"
 
   caveats <<~EOS
-    魏碑 0.0.6 尚未经过 Apple 公证。Homebrew 会使用固定 SHA-256 校验下载文件，
+    魏碑 0.0.7 尚未经过 Apple 公证。Homebrew 会使用固定 SHA-256 校验下载文件，
     但不会替代 macOS 的首次启动确认。
 
     首次打开如被拦截，请先尝试打开一次，再前往：
